@@ -1,1 +1,1 @@
-Welcome to the wanted-pre-onboarding-frontend wiki!
+TroubleShooting과 관련된 내용을 작성했습니다.
