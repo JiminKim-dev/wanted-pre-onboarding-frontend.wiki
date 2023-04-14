@@ -12,7 +12,7 @@
 # 해결
 > HashRouter를 사용하는 방법도 있지만 createBrowserRouter를 사용했기 때문에 BrowserRouter를 유지하는 방법으로 시도했다.
 
-- https://github.com/rafgraph/spa-github-pages를 참고하여 404.html과 index.html의 script 추가해서 리다이렉션을 유도한다.
+- https://github.com/rafgraph/spa-github-pages 를 참고하여 404.html과 index.html의 script 추가해서 리다이렉션을 유도한다.
 
 > When the GitHub Pages server gets a request for a path defined with frontend routes, e.g. example.tld/foo, it returns a custom 404.html page. The [custom 404.html page contains a script](https://github.com/rafgraph/spa-github-pages/blob/gh-pages/404.html) that takes the current url and converts the path and query string into just a query string, and then redirects the browser to the new url with only a query string and hash fragment. For example, example.tld/one/two?a=b&c=d#qwe, becomes example.tld/?/one/two&a=b~and~c=d#qwe.
 
